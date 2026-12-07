@@ -1,0 +1,1 @@
+# Criptografia-Simples-Cifra-de-C-sar-Sequ-ncia-Num-rica-
