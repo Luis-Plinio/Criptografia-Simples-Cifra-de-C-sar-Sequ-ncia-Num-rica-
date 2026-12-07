@@ -2,14 +2,11 @@
 
 **Disciplina:** Algoritmo e Pensamento Computacional
 **Professor:** Francisco de Assis Cavallaro
-**Repositório GitHub:** [LINK DO REPOSITÓRIO]
+**Repositório GitHub:** [\[LINK DO REPOSITÓRIO\]](https://github.com/Luis-Plinio/Criptografia-Simples-Cifra-de-C-sar-Sequ-ncia-Num-rica-)
 
 ## Integrantes
 
-- [NOME 1]
-- [NOME 2]
-- [NOME 3]
-- [NOME 4]
+- Luis Plinio Cornelio Mota (RGM: 47174081)
 
 ## Como compilar e usar
 
